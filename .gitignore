@@ -1,0 +1,21 @@
+# Ignore environment variable configuration files (contains API Keys)
+.env
+.env.local
+.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local data & temporary outputs
+mock_sales_transactions.csv
+mock_sales_transactions.xlsx
+Executive_Business_Report_*.pdf
+Structured_Analytics_Export_*.xlsx
+
+# IDE configurations
+.vscode/
+.idea/
